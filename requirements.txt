@@ -1,0 +1,7 @@
+flask
+selenium
+pytest
+pytest-html
+pytest-xdist
+requests
+webdriver-manager

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="add-event-card">
+        <h2>Add New Event</h2>
+        <form id="eventForm">
+            <input type="text" name="event_name" placeholder="Event Name" required>
+            <input type="date" name="event_date" required>
+            <button type="submit">Add Event</button>
+        </form>
+    </div>
+
+    <div class="events-table-card">
+        <h2>My Events</h2>
+        <table id="eventsTable">
+            <thead>
+                <tr>
+                    <th>Event Name</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Events will be dynamically added here -->
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

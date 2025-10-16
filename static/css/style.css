@@ -1,0 +1,215 @@
+/* General Body */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #1a1a2e;
+    color: #f0f0f0;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c2c54;
+    padding: 15px 30px;
+}
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #9d4edd;
+}
+.navbar .nav-links li {
+    display: inline;
+    margin-left: 20px;
+}
+.navbar .nav-links a {
+    color: #f0f0f0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.navbar .nav-links a:hover {
+    color: #7f5af0;
+}
+
+/* Form Card */
+.form-card {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #2c2c54;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #7f5af0;
+}
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #c77dff;
+}
+.form-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+.form-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #7f5af0;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.form-card button:hover {
+    background: #9d4edd;
+}
+
+/* Dashboard Layout */
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+/* ----------------------------- */
+/* Add Event Card */
+.add-event-card {
+    background: linear-gradient(145deg, #2c2c54, #1a1a2e);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #7f5af0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+
+.add-event-card h2 {
+    color: #c77dff;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Inputs inside Add Event Card */
+.add-event-card input[type="text"],
+.add-event-card input[type="date"] {
+    width: 30%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: #3a3a70;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.add-event-card input[type="text"]::placeholder,
+.add-event-card input[type="date"]::placeholder {
+    color: #c0b7f0;
+}
+
+.add-event-card input[type="text"]:focus,
+.add-event-card input[type="date"]:focus {
+    box-shadow: 0 0 10px #9d4edd;
+    background: #46468c;
+}
+
+/* Add Event Button */
+.add-event-card button {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    background: #7f5af0;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-event-card button:hover {
+    background: #9d4edd;
+    box-shadow: 0 0 15px #c77dff;
+}
+
+/* ----------------------------- */
+/* Events Table Card */
+.events-table-card {
+    background: linear-gradient(145deg, #2c2c54, #1a1a2e);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #7f5af0;
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+
+.events-table-card h2 {
+    color: #c77dff;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Events Table */
+#eventsTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#eventsTable th, #eventsTable td {
+    padding: 12px;
+    border-bottom: 1px solid #444;
+    text-align: left;
+}
+
+#eventsTable th {
+    color: #9d4edd;
+}
+
+#eventsTable tr:hover {
+    background: #3a3a70;
+}
+
+
+/*------*/
+/*Delete Button*/
+
+.delete-btn {
+    background: linear-gradient(135deg, #9d4edd, #7f5af0);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.delete-btn:hover {
+    background: linear-gradient(135deg, #7f5af0, #9d4edd);
+    box-shadow: 0 0 10px #9d4edd;
+    transform: scale(1.05);
+}
+
+
+/* ----------------------------- */
+/* Responsive */
+@media (max-width: 768px) {
+    .dashboard {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
